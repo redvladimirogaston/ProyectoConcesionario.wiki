@@ -32,7 +32,7 @@ Prioridad: Alta
 
 ### Pruebas de aceptación de usuario
 >Test ID: 01    
-Descripción: El Supervisor completa los campos obligatorios del formulario y la operación se ejecuta con éxito.    
+Descripción: El Supervisor completa los campos del formulario y la operación se ejecuta con éxito.    
 Input: El usuario introduce el siguiente juego de datos (ver Input)    
 Output: El sistema retorna un mensaje notificando el estado de la operación.   
 
