@@ -14,5 +14,7 @@ Prioridad: Alta
 # Criterio de aceptación  
 >Test id:01  
 >Descripción: Esto es una descripción  
->input: Esto es un input
+>input: Esto es un input  
+(*)Input  
+- vehiculo
  
