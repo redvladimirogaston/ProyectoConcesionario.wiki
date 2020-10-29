@@ -9,7 +9,7 @@ Prioridad: Alta
 ***
  
 
-**REQ-INF:01** El sistema deberá con posterioridad de la ejecución de una solicitud de registro de cliente persistir en el repositorio los siguientes datos.
+**REQ-INF:01** El sistema deberá con posterioridad de la ejecución de una solicitud de registro de cliente persistir en el repositorio los siguientes datos.  
 
 Datos personales
 
@@ -22,6 +22,16 @@ Datos personales
 * Piso
 * Departamento
 * Localidad  
+
+**REQ-INF02:** Nombre solo debe incluir letras y espacios.  
+**REQ-INF03:** DNI solo debe incluir números.  
+**REQ-INF04:** Teléfono solo debe incluir números, espacios y signos + y -.  
+**REQ-INF05:** Formato de email válido: usuario@origen.dominio.  
+**REQ-INF06:** Calle solo debe incluir letras, espacios y números.  
+**REQ-INF07:** Altura solo debe incluir números.  
+**REQ-INF08:** Piso solo debe incluir números.
+**REQ-INF09:** Departamento solo debe incluir letras y números.
+**REQ-UI1:** La localidad debe poder seleccionarse desde una lista desplegable. 
 
 # Pruebas de aceptación de usuario:
 > Test id: 01  
@@ -59,4 +69,3 @@ input: El usuario introduce el siguiente juego de datos ( * ) output: El sistema
 | Piso| 1 | 1 | 1 | 1 | 1 | 1 | p | 1 |
 | Departamento| d1 | d1 | d1 | d1 | d1 | d1 | d1 | d?|
 | Localidad| loc001 |loc001 |loc001 |loc001 |loc001 |loc001 |loc001 | loc001 |
-| output|Nombre solo debe incluir letras y espacios|DNI solo debe incluir números|Teléfono solo debe incluir números, espacios y signos + y -|Formato de email válido: usuario@origen.dominio |Calle solo debe incluir letras, espacios y números|Altura solo debe incluir números|Piso solo debe incluir números|Departamento solo debe incluir letras y números|
