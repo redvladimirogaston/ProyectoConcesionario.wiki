@@ -41,7 +41,7 @@ REQ-INF05: Tanto el nombre de usuario como el password no puede tener caracteres
 >Test id:05  
 >PRE-01: Los datos ingresados usuario o password no cumplen con REQ-INF[01-05].  
 >entrada: [email: johndoemail.com][password:vigote123.]
->respuesta esperada: El sistema verifica que los datos ingresados no son válidos.   
+>respuesta esperada: El sistema verifica que los datos ingresados no son válidos y no permite el acceso.   
 
 # Criterios de aceptación   
 
