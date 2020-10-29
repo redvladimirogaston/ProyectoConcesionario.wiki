@@ -5,10 +5,10 @@ Tipo de user story: feature Esfuerzo estimado: 16
 Tamaño: B
 Prioridad: Alta
 
-Requisitos asociados
+## Requisitos asociados
 REQ-INF:4 Como supervisor puedo registrar orden de trabajo
 
-Criterio de aceptación
+## Criterio de aceptación
 Test id:01
 Descripción: Como supervisor podre cargar una order de trabajo 
 
