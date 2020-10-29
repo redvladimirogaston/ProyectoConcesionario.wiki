@@ -29,8 +29,8 @@ Datos personales
 **REQ-INF05:** Formato de email válido: usuario@origen.dominio.  
 **REQ-INF06:** Calle solo debe incluir letras, espacios y números.  
 **REQ-INF07:** Altura solo debe incluir números.  
-**REQ-INF08:** Piso solo debe incluir números.
-**REQ-INF09:** Departamento solo debe incluir letras y números.
+**REQ-INF08:** Piso solo debe incluir números.  
+**REQ-INF09:** Departamento solo debe incluir letras y números.  
 **REQ-UI1:** La localidad debe poder seleccionarse desde una lista desplegable. 
 
 # Pruebas de aceptación de usuario:
@@ -64,7 +64,7 @@ input: El usuario introduce el siguiente juego de datos ( * ) output: El sistema
 |DNI|12345678|123465678?|12345678|12345678|12345678|12345678|12345678|12345678|
 | Teléfono|11-1111-1111|11-1111-1111|11-1111-111@|11-1111-1111|11-1111-1111|11-1111-1111|11-1111-1111|11-1111-1111
 | Email|uap@mail.com|uap@mail.com|uap@mail.com|uapmail.com|uap@mail.com|uap@mail.com|uap@mail.com |uap@mail.com |
-| Calle| str001 | str001 | str001 | str001 | str001 | str001 | str001 | str001 |
+| Calle| str001 | str001 | str001 | str001 | str00? | str001 | str001 | str001 |
 | Atura| 1010 | 1010 | 1010 | 1010 | 1010 | 101a | 1010 | 1010 |
 | Piso| 1 | 1 | 1 | 1 | 1 | 1 | p | 1 |
 | Departamento| d1 | d1 | d1 | d1 | d1 | d1 | d1 | d?|
