@@ -2,7 +2,7 @@
 **Descripción:** Como supervisor puedo registrar vehículo durante el proceso de alta de cliente.   
 
 Tipo de user story: feature
-Esfuerzo estimado: 1  
+Esfuerzo estimado: 20  
 Tamaño: B  
 Prioridad: Alta   
 
