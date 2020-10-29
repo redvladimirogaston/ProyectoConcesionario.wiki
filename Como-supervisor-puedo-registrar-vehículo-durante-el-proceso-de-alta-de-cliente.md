@@ -13,8 +13,9 @@ Prioridad: Alta
 
 # Criterio de aceptación  
 >Test id:01  
->Descripción: Esto es una descripción  
->input: Esto es un input  
+>Descripción: El sistema deberá con posterioridad de la ejecución de una solicitud de registro de vehiculos persistir en el repositorio los siguientes datos.  
+>input: El usuario introduce el siguiente juego de datos (*) output: El sistema retorna feedback notificando el status de la operación.  
+  
 (*)Input  
 - nroChasis  
 - nroMotor
@@ -22,5 +23,5 @@ Prioridad: Alta
 - marca  
 - modelo  
 - color 
-- combustion
+- combustión
  
