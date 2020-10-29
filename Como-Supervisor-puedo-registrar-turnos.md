@@ -1,6 +1,6 @@
 ## User Story   
 
-**Descripción:** Como Supervisor quiero registrar turnos brindar servicio de taller
+**Descripción:** Como Supervisor quiero registrar turnos para brindar servicio de taller
 
 Tipo de User Story: feature   
 Esfuerzo estimado: 10 hrs   
