@@ -45,4 +45,4 @@ REQ-INF05: Tanto el nombre de usuario como el password no puede tener caracteres
 
 # Criterios de aceptación   
 
-Se considerará la historio como finalizada en el caso de que las UAT planificadas pasen de forma exitosa.
+Se considerará la historia de usuario como finalizada en el caso de que las UAT planificadas pasen de forma exitosa.
