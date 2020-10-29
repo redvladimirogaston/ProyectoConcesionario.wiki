@@ -16,5 +16,11 @@ Prioridad: Alta
 >Descripción: Esto es una descripción  
 >input: Esto es un input  
 (*)Input  
-- vehiculo
+- nroChasis  
+- nroMotor
+- kilometraje  
+- marca  
+- modelo  
+- color 
+- combustion
  
