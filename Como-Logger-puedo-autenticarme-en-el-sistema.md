@@ -20,27 +20,27 @@ REQ-INF05: Tanto el nombre de usuario como el password no puede tener caracteres
 
 >Test id:01  
 >PRE-01: Los datos en cuenta de usuario, con usuario y password corresponden a un usuario registrado activo.  
->entrada: [email: johndoe@mail.com][password:vigote1.]
+>entrada: [email: johndoe@mail.com][password:bigote1.]
 >respuesta esperada: El sistema autentica los datos y le permite el acceso.   
 
 >Test id:02  
 >PRE-01: Los datos en cuenta de usuario, con usuario y password corresponden a un usuario registrado inactivo.  
->entrada: [email: johndoe2@mail.com][password:vigote2.]
+>entrada: [email: johndoe2@mail.com][password:bigote2.]
 >respuesta esperada: El sistema autentica los datos y no le permite el acceso.   
 
 >Test id:03  
 >PRE-01: Los datos en cuenta de usuario, con usuario y password corresponden a un usuario no registrado.  
->entrada: [email: johndoe3@mail.com][password:vigote3.]
+>entrada: [email: johndoe3@mail.com][password:bigote3.]
 >respuesta esperada: El sistema no autentica los datos y no le permite el acceso.   
 
 >Test id:04  
 >PRE-01: Los datos en cuenta de usuario, con usuario y password corresponden a un usuario registrado activo.  
->entrada: [email: johndoe@mail.com][password:vigote1.]
+>entrada: [email: johndoe@mail.com][password:bigote1.]
 >respuesta esperada: El sistema autentica los datos y le permite el acceso.   
 
 >Test id:05  
 >PRE-01: Los datos ingresados usuario o password no cumplen con REQ-INF[01-05].  
->entrada: [email: johndoemail.com][password:vigote123.]
+>entrada: [email: johndoemail.com][password:bigote123.]
 >respuesta esperada: El sistema verifica que los datos ingresados no son válidos y no permite el acceso.   
 
 # Criterios de aceptación   
