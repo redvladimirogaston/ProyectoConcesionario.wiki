@@ -1,5 +1,5 @@
 # User Story   
-Descripción: Como registrador registrador de cliente quiero registrar un cliente.
+**Descripción:** Como registrador registrador de cliente quiero registrar un cliente.
 
 Tipo de user story: feature  
 Esfuerzo estimado: 20  
