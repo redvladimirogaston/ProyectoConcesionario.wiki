@@ -1,4 +1,4 @@
-User Story
+# User Story
 Descripción: Como supervisor puedo registrar orden de trabajo
 
 Tipo de user story: feature Esfuerzo estimado: 16
