@@ -70,3 +70,7 @@ input: El usuario introduce el siguiente juego de datos ( * ) output: El sistema
 | Piso| 1 | 1 | 1 | 1 | 1 | 1 | p | 1 |
 | Departamento| d1 | d1 | d1 | d1 | d1 | d1 | d1 | d?|
 | Localidad| loc001 |loc001 |loc001 |loc001 |loc001 |loc001 |loc001 | loc001 |
+
+# Criterios de aceptación   
+
+Se considerará la historia de usuario como finalizada en el caso de que las UAT planificadas pasen de forma exitosa.
