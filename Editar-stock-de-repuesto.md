@@ -8,7 +8,7 @@ Prioridad: Media
 ***
    
 ## Requerimientos Asociados   
-**REQ-INF:19** Editar stock de repuesto   
+**REQ-INF:21** Editar stock de repuesto   
 
 **REQ-UI:01** El sistema permitirá al Supervisor editar stock seleccionado desde una tabla de repuestos.   
 **REQ-UI:02** Se debe actualizar la tabla.   
@@ -16,6 +16,6 @@ Prioridad: Media
 ## Criterio de aceptación   
 
 Se considerará como aceptada la historia de usuario si se cumplen con los requisitos:   
-**REQ-INF:19**  
+**REQ-INF:21**  
 **REQ-UI:01**   
 **REQ-UI:02**
