@@ -7,7 +7,7 @@ Requiere que el software diferencie el país y sucursal al momento de las operac
 Dada la pandemia, la devaluación y la volatilidad del mercado Argentino, el Cliente se ha visto en la necesidad de ampliar su negocio asociándose con otro concesionario cuyas operaciones diarias son exactamente iguales. 
 
 
-Tipo de user story: feature 
+Tipo de user story: Change
 
 Esfuerzo estimado: 20
 
