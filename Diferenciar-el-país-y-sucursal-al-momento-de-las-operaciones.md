@@ -16,7 +16,7 @@ Tamaño: B
 Prioridad: Alta
 
 ## Requisitos asociados
-REQ-INF:42 Diferenciar el país y sucursal al momento de las operaciones
+REQ-INF:29 Diferenciar el país y sucursal al momento de las operaciones
 
 ## Criterio de aceptación
 Test id:01
