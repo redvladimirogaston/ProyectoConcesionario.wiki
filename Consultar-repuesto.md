@@ -11,6 +11,7 @@ Prioridad: Media
 **REQ-INF:23** Consultar repuesto   
 
 **REQ-UI:01** El sistema mostrar una tabla con los respuestos y su stock 
+
 **REQ-UI:02** Se debe poder filtrar el repuesto buscado  
 
 ## Criterio de aceptación   
