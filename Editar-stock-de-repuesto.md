@@ -1,5 +1,5 @@
 # User Story   
-**Descripción:** Como supervisor puedo cambiar stock de repuestos desde un archivo.
+**Descripción:** Como supervisor puedo cambiar stock de repuestos.
 
 Tipo de User Story: feature   
 Esfuerzo estimado: 4   
