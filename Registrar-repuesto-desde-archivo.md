@@ -10,8 +10,8 @@ Prioridad: Media
 ## Requerimientos Asociados   
 **REQ-INF:22** Registrar repuesto desde archivo   
 
-**REQ-UI:01** El sistema....   
-**REQ-UI:02** Se debe ....   
+**REQ-UI:01** El sistema debera importar un archivo en formato .csv, el cual contiene los registros de nuevos repuestos 
+**REQ-UI:02** Se debe ver en la lista de respuestos, los nuevos agregados por el archivo 
 
 ## Criterio de aceptación   
 
