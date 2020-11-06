@@ -1,5 +1,5 @@
 # User Story   
-**Descripción:** Como supervisor puedo cambiar el estado de una orden de trabajo a aprobado.
+**Descripción:** Como supervisor puedo consultar stock de un repuesto.
 
 Tipo de User Story: feature   
 Esfuerzo estimado: 20   
@@ -10,8 +10,8 @@ Prioridad: Media
 ## Requerimientos Asociados   
 **REQ-INF:23** Consultar repuesto   
 
-**REQ-UI:01** El sistema....   
-**REQ-UI:02** Se debe ....   
+**REQ-UI:01** El sistema mostrar una tabla con los respuestos y su stock 
+**REQ-UI:02** Se debe poder filtrar el repuesto buscado  
 
 ## Criterio de aceptación   
 
