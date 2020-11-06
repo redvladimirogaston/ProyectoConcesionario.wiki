@@ -18,7 +18,19 @@ Prioridad: Alta
 ## Requisitos asociados
 REQ-INF:29 Diferenciar el país y sucursal al momento de las operaciones
 
+REQ-UI:01: El sistema debera permitir elegir la sucursal
+
+REQ-UI:02: Los reportes deben estar diferenciados por sucursal segun corresponda
+
+REQ-UI:03: Los usuarios deben pertenecer a una sola sucursal
+
+REQ-UI:04: Tanto los autos ,como las autopartes, deben pertencer a una sucursal 
+
+
 ## Criterio de aceptación
-Test id:01
-Descripción:
-input: 
+Se considerará como aceptada la historia de usuario si se cumplen con los requisitos:
+REQ-INF:29
+REQ-UI:01
+REQ-UI:02
+REQ-UI:03
+REQ-UI:04
