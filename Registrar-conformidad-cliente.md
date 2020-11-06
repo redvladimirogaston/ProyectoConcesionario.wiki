@@ -1,5 +1,5 @@
 # User Story   
-**Descripción:** Como supervisor puedo cambiar el estado de una orden de trabajo a aprobado.
+**Descripción:** Como supervisor puedo registrar la conformidad del cliente.
 
 Tipo de User Story: feature   
 Esfuerzo estimado: 4   
