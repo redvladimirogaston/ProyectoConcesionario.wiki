@@ -18,7 +18,8 @@ Prioridad: Alta
 ***
 
 ## Criterios de aceptación
-1. Se considerará como aceptada la historia de usuario si se cumplen con los requisitos **REQ-INF:06**, **REQ-UI:01** y **REQ-UI:02**.
+1. Se genera una entrega de vehículo cuando la orden de trabajo tenga sus facturas PAGA y sus presupuestos en estado FINALIZADO. 
+2. Se considerará como aceptada la historia de usuario si se cumplen con los requisitos **REQ-INF:06**, **REQ-UI:01** y **REQ-UI:02**.
 
 ### Pruebas de aceptación de usuario
 >Test ID: 01    
