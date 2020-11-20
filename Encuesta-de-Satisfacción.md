@@ -8,7 +8,7 @@ Prioridad: Media
 ***
    
 ## Requerimientos Asociados   
-**REQ-INF:24** Registrar conformidad cliente   
+**REQ-INF:24** Enviar encuesta de satisfacción de servicio   
 
 **REQ-UI:01** Al registrar una entrega de vehículo, el sistema enviará automáticamente una encuesta de conformidad.   
 
