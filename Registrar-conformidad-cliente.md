@@ -10,12 +10,8 @@ Prioridad: Media
 ## Requerimientos Asociados   
 **REQ-INF:24** Registrar conformidad cliente   
 
-**REQ-UI:01** El sistema enviará encuesta de conformidad.   
-**REQ-UI:02** Se debe guardar el resultado de la encuesta.   
+**REQ-UI:01** Al registrar una entrega de vehículo, el sistema enviará automáticamente una encuesta de conformidad.   
 
 ## Criterio de aceptación   
 
-Se considerará como aceptada la historia de usuario si se cumplen con los requisitos:   
-**REQ-INF:24**  
-**REQ-UI:01**   
-**REQ-UI:02**
+Se considerará como aceptada la historia de usuario si se cumplen con los requisitos:**REQ-INF:24**, **REQ-UI:01**, **REQ-UI:02**
