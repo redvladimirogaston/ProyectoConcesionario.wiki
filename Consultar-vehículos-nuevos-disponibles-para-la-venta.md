@@ -8,7 +8,7 @@ Prioridad: alta
 ***
    
 ## Requerimientos Asociados   
-**REQ-INF:1** El sistema debe mostrar todos los vehículos nuevos que la concesionaria tiene en stock.
+**REQ-INF:1** El sistema debe mostrar todos los vehículos nuevos que la concesionaria tiene en stock.  
 **REQ-INF:2** Se deben mostrar los siguientes datos:  
 
 
