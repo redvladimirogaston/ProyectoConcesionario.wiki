@@ -27,6 +27,9 @@ Prioridad: Alta
 * El monto de las cuotas.  
 * Precio final del vehículo.  
 
+**REQ-UI01:** El cliente se debe poder buscar por DNi (issue#56) o registrar uno nuevo (issue#58).  
+**REQ-UI02:** El vehículo se debe poder seleccionar desde una tabla.  
+
 # Pruebas de aceptación de usuario:
 
 # Criterios de aceptación  
