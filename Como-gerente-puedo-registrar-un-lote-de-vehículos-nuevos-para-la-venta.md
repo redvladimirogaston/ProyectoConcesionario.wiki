@@ -8,8 +8,8 @@ Prioridad: Alta
 ## Requerimientos asociados
 **REQ-INF:44** Como gerente puedo registrar un lote de vehículos nuevos para la venta
 
-**REQ-UI:01** El sistema permitirá al gerente cargar un archivo que contenga los lotes de vehículos.
-**REQ-UI:02** El sistema debe mostrar la información de los vehículos disponibles para la venta.    
+**REQ-UI:01** El sistema permitirá al gerente cargar un archivo que contenga los lotes de vehículos.   
+**REQ-UI:02** El sistema debe mostrar la información de los vehículos disponibles para la venta.     
 **REQ-UI:03** El sistema permitirá buscar información de los vehículos disponibles para la venta mediante filtros: Marca.    
 
 ***
