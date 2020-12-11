@@ -1,0 +1,5 @@
+- La garantía cubría la mano de obra y algunos repuestos.   
+- Los repuestos tienen un booleano si los cubre la garantía o no.
+- Los repuestos se cargan desde el repuestos_nuevos.yml y hay que agregar el booleano.
+- Al momento de calcular el monto total de la factura hay que consultar si lo cubre la garantía o no.   
+- La garantía del automóvil cubre una n cantidad de años y una cantidad k de kilometraje.
