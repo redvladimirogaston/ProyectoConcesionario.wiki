@@ -2,8 +2,8 @@
 **Descripción:** Gestionar servicio de mantenimiento de automotores en garantia.
 
 Tipo de User Story: feature   
-Esfuerzo estimado: 2   
-Prioridad: Media      
+Esfuerzo estimado: 33   
+Prioridad: Alta      
 
 ***
    
