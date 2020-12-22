@@ -2,7 +2,7 @@
 **Descripción:** Reporte de ingresos y egresos diarios, mensuales y semanales. 
 
 Tipo de User Story: feature   
-Esfuerzo estimado: 2   
+Esfuerzo estimado: 20   
 Prioridad: Media      
 
 ***
