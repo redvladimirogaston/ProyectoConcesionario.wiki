@@ -1,5 +1,0 @@
-- Reporte de ingresos diarios   
-- Reporte de egresos diarios   
-- Reporte de ingresos mensuales   
-- Reporte de ingresos Semanales   
-- Reporte de 'repuestos'
